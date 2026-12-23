@@ -1,0 +1,17 @@
+From: Example Billing <billing@example.org>
+Reply-To: office@example.net
+To: Analyst <analyst@example.org>
+Subject: Synthetic triage sample
+Authentication-Results: mx.example.org; spf=fail; dkim=fail; dmarc=fail
+Content-Type: multipart/mixed; boundary="training"
+
+--training
+Content-Type: text/plain; charset=UTF-8
+
+Synthetic example. The following is documentation-only: http://192.0.2.10/
+--training
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="training.cmd"
+
+This is inert placeholder text, not a runnable script.
+--training--
